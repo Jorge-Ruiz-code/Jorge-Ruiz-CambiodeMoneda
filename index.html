@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de monedas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="container">
+        <img src="./img/logo.png" alt="Logo MasterCalculator">
+        <button class="header__button" id="reincio"><i class="fa-solid fa-arrows-rotate"></i> Reiniciar valores</button>
+    </header>
+    
+    <main class="container">
+        <div class="about">
+            <h2 class="about__title">Conversor de moneda</h2>
+            <p class="about__description">Convierte las monedas más populares con nuestra calculadora de conversión de moneda.</p>
+        </div>
+        <form action="#">
+            <div class="form__item">
+                <label class="form__label" for="moneda">Introduce la cantidad que deseas: </label>
+                <div class="form__group">
+                    <input class="form__input" type="text" name="quetzal" id="quetzal" value="Q" readonly>
+                    <input class="form__input" type="text" name="moneda" id="moneda" placeholder="1">
+                </div>
+                <p class="form__error" id="error"></p>
+            </div>
+            <!-- Cantidad en dolales -->
+            <div class="form__item">
+                <label class="form__label" for="dolares">Cantidad en Dólares: </label>
+                <input class="form__input" type="text" name="dolares" id="dolares" value="0.13" readonly>
+            </div>
+            <!-- Cantidad en euros -->
+            <div class="form__item">
+                <label class="form__label" for="dolares">Cantidad en Euros: </label>
+                <input class="form__input" type="text" name="euros" id="euros" value="0.11" readonly>
+            </div>
+            <!-- Cantidad en pesos -->
+            <div class="form__item">
+                <label class="form__label" for="dolares">Cantidad en Peso mexicano: </label>
+                <input class="form__input" type="text" name="pesos" id="pesos" value="2.33" readonly>
+            </div>
+            <div class="form__item">
+                <button type="button" class="form__button" id="conversion">Convertir</button>
+            </div>
+            
+        </form>    
+    </main>
+
+    <footer class="container">
+        <p>Pagina Hecha by &copy;Jorge Ruiz</p>
+    </footer>
+    <script src="./js/app.js"></script>
+</body>
+</html>

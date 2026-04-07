@@ -1,0 +1,122 @@
+*{
+    font-family: "Roboto Condensed", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F5F5;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 5rem;
+    padding: 2rem 0;
+}
+
+button {
+    background-color: #FD0C49;
+    color: #FFF;
+    font-weight: 400;
+    border: 1px solid #CED4DA;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #a60f34;
+    transform: scale(1.05);
+}
+
+.header__button {
+    padding: 0.5rem 1rem;
+}
+
+main {
+    display: grid;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+.about__title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+form {
+    display: grid;
+    gap: 1rem;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.form__item {
+    display: grid;
+}
+
+.form__label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.form__input {
+    width: 60%;
+    max-width: 400px;
+    border: 1px solid #CED4DA;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 300;
+    padding: 0.5rem;
+}
+
+.form__group {
+    width: 60%;
+    max-width: 400px;
+    display: flex;
+    justify-content: start;
+}
+
+.form__group .form__input:first-child {
+    width: 15%;
+    text-align: center;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-color: #CED4DA;
+}
+
+.form__group .form__input:last-child {
+    width: 85%;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.form__button {
+    width: 60%;
+    max-width: 400px;
+    font-size: 1.5rem;
+    padding: 0.5rem 1rem;
+}
+
+.form__error {
+    text-align: center;
+    color: #fd0c49;
+    font-weight: 300;
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+footer {
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: 100;
+    text-align: center;
+}
